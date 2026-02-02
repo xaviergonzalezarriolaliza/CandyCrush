@@ -1,1 +1,2 @@
-# CandyCrush trial tests
+# CandyCrush
+CandyCrush testing
